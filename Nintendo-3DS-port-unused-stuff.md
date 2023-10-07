@@ -11,12 +11,6 @@ This is a list of unused stuff on the [Nintendo 3DS port branch](https://github.
 * graphics.scaleDown()
 * graphics.scaleUp()
 
-# Unused variables
-
-* window.fullscreen
-* window.resizable
-
 # Functions that are not available in **LÖVE Potion**, but are used in the main version.
 
 * love.window.showMessageBox() - **NOTE:** This should be replaced with in-game dialog system.
-* love.window.setTitle()
