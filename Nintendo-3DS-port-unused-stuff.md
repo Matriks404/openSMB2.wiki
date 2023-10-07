@@ -10,8 +10,6 @@ This is a list of unused stuff on the [Nintendo 3DS port branch](https://github.
 * editor.view.moveToVerticalStart()
 * graphics.scaleDown()
 * graphics.scaleUp()
-* window.update()
-* window.updateFullscreen()
 
 # Unused variables
 
